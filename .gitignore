@@ -1,0 +1,26 @@
+# Python environment
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data files (Crucial: Prevents uploading large/private datasets)
+Data/*.csv
+Data/Arrythmia/
+# If you want to keep the folder structure but not the files:
+# !Data/.gitkeep
+
+# Project-specific outputs
+src/Results/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
